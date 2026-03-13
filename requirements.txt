@@ -1,0 +1,7 @@
+flask
+requests
+supabase
+gdeltdoc
+transformers
+torch
+python-dotenv
